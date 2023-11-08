@@ -20,3 +20,11 @@ The Menu System/ Features created:
 5. Exit
 
 ## Testing
+
+Java Classes Used:
+Song.java is used to store constructors and gets the Artist, Song and Play Count.
+Playlist.java is used to manage a list of songs and provides methods to add, remove, and print songs based on play count.
+Main.java demonstrates how to use the Playlist class by adding songs, incrementing play counts, printing songs, and removing a song from the library.
+
+
+
