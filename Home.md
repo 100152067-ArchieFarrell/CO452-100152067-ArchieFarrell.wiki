@@ -9,4 +9,14 @@
 ### Song Data for Playlist:
 ![image](https://github.com/100152067-ArchieFarrell/CO452-100152067-ArchieFarrell/assets/98536488/b7a6cd49-4221-4004-b149-c142da30448f)
 
+##Design
+
+The Menu System/ Features created:
+
+1. Add a Song to the Collection
+2. Remove a song from the collection
+3. Print a list of songs.
+4. Print a list of songs over a inputted number of plays.
+5. Exit
+
 ## Testing
