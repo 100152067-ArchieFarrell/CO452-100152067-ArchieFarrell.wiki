@@ -28,14 +28,3 @@ Main.java demonstrates how to use the Playlist class by adding songs, incrementi
 
 
 
-<html>
-<body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-3567f654-7fff-8918-be0e-22488d27b24f"><div dir="ltr" style="margin-left:0pt;" align="left">
-
-Test | Source Code | Expected Result | Actual Result
--- | -- | -- | --
-Adding a Song | // Main Method for Adding a song to the existing List                case 1:                    System.out.println("Enter artist name:");                    String artist = input.nextLine();                    System.out.println("Enter song title:");                    String title = input.nextLine();                    System.out.println("Enter song title:");                    int playCount = input.nextInt();                    Song newSong = new Song(artist, title, playCount);                    album.addSong(newSong);                    System.out.println("Song added successfully!");                    break; | Using the Scanner for User input and then storing the Artist Name, Song Name and Play Count in the array. The Program should then go back to the menu and then the user can print the updated Playlist | ScreenShot 1
-
-</div></b><!--EndFragment-->
-</body>
-</html>
