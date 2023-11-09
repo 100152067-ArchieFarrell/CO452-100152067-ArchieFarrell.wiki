@@ -26,5 +26,22 @@ Song.java is used to store constructors and gets the Artist, Song and Play Count
 Playlist.java is used to manage a list of songs and provides methods to add, remove, and print songs based on play count.
 Main.java demonstrates how to use the Playlist class by adding songs, incrementing play counts, printing songs, and removing a song from the library.
 
+### All Testing Screenshots are below
 
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-9827175c-7fff-17bf-0ca2-199545a51111"><div dir="ltr" style="margin-left:0pt;" align="left">
+
+Test | Source Code | Expected Result | Actual Result
+-- | -- | -- | --
+Adding a Song | // Main Method for Adding a song to the existing List                case 1:                    System.out.println("Enter artist name:");                    String artist = input.nextLine();                    System.out.println("Enter song title:");                    String title = input.nextLine();                    System.out.println("Enter song title:");                    int playCount = input.nextInt();                    Song newSong = new Song(artist, title, playCount);                    album.addSong(newSong);                    System.out.println("Song added successfully!");                    break; | Using the Scanner for User input and then storing the Artist Name, Song Name and Play Count in the array. The Program should then go back to the menu and then the user can print the updated Playlist | ScreenShot 1 & 2
+Removing a Song | // Main Method for removing Song from existing ArrayList                    case 2:                    System.out.println("Enter artist name of the song to remove:");                    String removeArtist = input.nextLine();                    System.out.println("Enter song title of the song to remove:");                    String removeTitle = input.nextLine();                    System.out.println("Enter Play Count of the song to remove");                    int removePlayCount = input.nextInt();                    album.removeSong(removeArtist, removeTitle, removePlayCount);                    System.out.println("Song removed successfully!");                    break; | Using the Scanner for user input on what song they would like to be removed from the list. The user is then returned to the menu where if you print out all songs the deleted song will be removed | Screenshot 3 & 4
+Print Song List | //Main Method for Printing songs from exsting ArrayList                case 3:                    System.out.println("All Songs:");                    album.printAllSongs();                    break; | User inputs option 3 on the menu and the list of songs is displayed. | Screenshot 5
+Print Song List over inputted threshold | // Main Method for Priting songs over inputted Threshold from exsting ArrayList                    case 4:                    System.out.println("Enter play count threshold:");                    int playCountThreshold = input.nextInt();                    input.nextLine(); // Consume newline character after reading integer input                    System.out.println("Songs with more than " + playCountThreshold + " play(s):");                    album.printSongsOverPlayCount(playCountThreshold);                    break; | User selects option 4 and the program asks the user to enter the play count threshold. The program then outputs the songs over the user inputted threshold. | Screenshot 6
+Exit Program | case 5:                    System.out.println("Exiting program. Goodbye!");                    input.close();                    System.exit(0);                    break; | When option 5 is selected by the user it stops the program. | Screenshot 7
+Program Error | default:                    System.out.println("Invalid choice. Please try again.");            } | If the user enters an option that isn't available the program will return the menu for another go at selecting the option. | Screenshot 8
+
+</div></b><!--EndFragment-->
+</body>
+</html>
 
