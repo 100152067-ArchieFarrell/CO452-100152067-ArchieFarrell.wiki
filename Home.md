@@ -45,3 +45,8 @@ Program Error | default:                    System.out.print
 </body>
 </html>
 ## Screenshots
+
+Screenshot 1:
+
+![image](https://github.com/100152067-ArchieFarrell/CO452-100152067-ArchieFarrell/assets/98536488/b648716c-ceaa-4e53-abbb-256ed55f619d)
+
