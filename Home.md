@@ -90,6 +90,18 @@ Screenshot 8:
 
 ## Evaluation:
 
+To Make my program more user friendly I would make the songs in the list number so they are easier to remove. At the moment all the details have to be entered to remove so can fail due to user error.
+
+I would also make the menu more user friendly by implementing a table such as:
+1.Add Song
+2.Remove Song
+3.Print Songs
+4.Print Songs over certain threshold.  
+5. Exit 
+ 
+Overall I'm happy with how the application works and that it complies with all requirements.
+
+
 
 
 
