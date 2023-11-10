@@ -23,6 +23,9 @@ Use Case Diagram:
 
 ![image](https://github.com/100152067-ArchieFarrell/CO452-100152067-ArchieFarrell/assets/98536488/0ad7c9f7-96cb-4d2c-b638-2faf37470210)
 
+Classes diagrams:
+![image](https://github.com/100152067-ArchieFarrell/CO452-100152067-ArchieFarrell/assets/98536488/59f5995a-75d9-428e-9988-cc03b3d6e21f)
+
 
 ## Testing
 
