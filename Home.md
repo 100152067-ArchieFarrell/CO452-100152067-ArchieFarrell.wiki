@@ -19,6 +19,11 @@ The Menu System/ Features created:
 4. Print a list of songs over a inputted number of plays.
 5. Exit
 
+Use Case Diagram:
+
+![image](https://github.com/100152067-ArchieFarrell/CO452-100152067-ArchieFarrell/assets/98536488/51945cb9-5b0c-4a93-a3a4-80f34ff10530)
+
+
 ## Testing
 
 Java Classes Used:
